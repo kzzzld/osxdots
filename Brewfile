@@ -94,7 +94,7 @@ cask "desktoppr"
 cask "discord"
 # Web browser
 cask "firefox"
-cask "font-iosevka-nerd-font"
+cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Web browser
@@ -115,9 +115,5 @@ cask "steam"
 cask "thunderbird"
 # Virtual machines UI using QEMU
 cask "utm"
-# GPU-accelerated cross-platform terminal emulator and multiplexer
-cask "wezterm"
 # Native desktop client for WhatsApp
 cask "whatsapp"
-# Gecko based web browser
-cask "zen"
