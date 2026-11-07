@@ -31,7 +31,8 @@ config.colors = {
 }
 
 -- font
-config.font = wezterm.font("Iosevka Nerd Font")
+--config.font = wezterm.font("Iosevka Nerd Font")
+config.font = wezterm.font("JetBrainsMono Nerd Font")
 config.font_size = 14
 
 -- window
