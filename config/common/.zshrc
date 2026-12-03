@@ -14,6 +14,9 @@ alias la="eza -a --icons=always --color=always"
 alias lla="eza -la --icons=always --color=always"
 alias tree="eza --tree --icons=always --color=always"
 
+alias roblox='open -na Roblox --env HTTPS_PROXY=http://127.0.0.1:8080'
+alias roblox-studio='open -na RobloxStudio --env HTTPS_PROXY=http://127.0.0.1:8080'
+
 # SSH
 if [[ $OSTYPE == darwin* && -f ~/.ssh/id_ed25519 ]]; then
   ssh-add --apple-use-keychain ~/.ssh/id_ed25519 >/dev/null 2>/dev/null
@@ -21,3 +24,6 @@ fi
 
 # env
 export EDITOR="nvim"
+
+# Startup
+fastfetch -c neofetch
