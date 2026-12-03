@@ -1,17 +1,28 @@
 tap "can1357/tap"
 tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae", trusted: true
+tap "kzzzld/tap", "https://github.com/kzzzld/tap", trusted: true
+tap "mstcvk/tap"
 tap "nikitabobko/tap"
 tap "tigase/tigase"
+tap "tonisives/tap"
+# Command-line tool for formatting Nix Code
+brew "alejandra"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
 # GNU binary tools for native development
 brew "binutils"
 # Console Matrix
 brew "cmatrix"
+# Dependency manager for Cocoa projects
+brew "cocoapods"
 # Modern, maintained replacement for ls
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
+# Play, record, convert, and stream many audio and video codecs
+brew "ffmpeg-full", link: true
 # GNU compiler collection
 brew "gcc"
 # GitHub command-line tool
@@ -38,6 +49,8 @@ brew "llvm"
 brew "make"
 # Netwide Assembler (NASM) is an 80x86 assembler
 brew "nasm"
+# NCurses Disk Usage
+brew "ncdu"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Open-source, cross-platform JavaScript runtime environment
@@ -48,8 +61,16 @@ brew "ripgrep"
 brew "opencode"
 # Development kit for the Java programming language
 brew "openjdk"
+# Development kit for the Java programming language
+brew "openjdk@17"
 # Pinentry for GPG on Mac
 brew "pinentry-mac"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Easier way to include C code in your Go program
+brew "pkg-config-wrapper"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
 # Generic machine emulator and virtualizer
 brew "qemu"
 # Simple and easy-to-use library to learn videogames programming
@@ -60,6 +81,8 @@ brew "starship"
 brew "stow"
 # Parser generator tool
 brew "tree-sitter-cli"
+# Watch files and take action when they change
+brew "watchman"
 # Internet file retriever
 brew "wget"
 # Pluggable terminal workspace, with terminal multiplexer as the base feature
@@ -78,8 +101,16 @@ brew "can1357/tap/omp", trusted: true
 brew "felixkratz/formulae/borders"
 # Custom macOS statusbar with shell plugin, interaction and graph support
 brew "felixkratz/formulae/sketchybar"
+# Browse Hacker News from the terminal
+brew "kzzzld/tap/hckr"
 # AeroSpace is an i3-like tiling window manager for macOS
 cask "nikitabobko/tap/aerospace", trusted: true
+# Command-line tools for building and debugging Android apps
+cask "android-commandlinetools"
+# Tools for building Android applications
+cask "android-studio"
+# Memory training application
+cask "anki"
 # XMPP client based on TigaseSwift library
 cask "tigase/tigase/beagleim", trusted: true
 # Display management tool
@@ -88,10 +119,14 @@ cask "betterdisplay"
 cask "chatgpt"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Web browser with integrated AI assistant
+cask "comet"
 # Command-line tool to set the desktop picture
 cask "desktoppr"
 # Voice and text chat software
 cask "discord"
+# Video editor
+cask "filmcraft"
 # Web browser
 cask "firefox"
 cask "font-jetbrains-mono-nerd-font"
@@ -103,14 +138,22 @@ cask "google-chrome"
 cask "localsend"
 # Mouse utility to add gesture functions and smooth scrolling to 3rd party mice
 cask "mac-mouse-fix"
+# Multi-connection download manager with Safari, Chrome and video support
+cask "mstcvk/tap/mc-download-manager", trusted: true
 # App to write, plan, collaborate, and get organised
 cask "notion"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# System-wide Vim mode
+cask "tonisives/tap/ovim", trusted: true
 # Minecraft launcher
 cask "prismlauncher"
 # Instant messaging application focusing on security
 cask "signal"
 # Video game digital distribution service
 cask "steam"
+# Real time file synchronisation software
+cask "syncthing-app"
 # Customizable email client
 cask "thunderbird"
 # Virtual machines UI using QEMU
