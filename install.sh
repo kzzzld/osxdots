@@ -31,9 +31,11 @@ defaults write -g com.apple.swipescrolldirection -boolean NO
 defaults write com.apple.dock "autohide" -bool "true"
 defaults write com.apple.dock "orientation" -string "bottom"
 defaults write com.apple.dock "show-recents" -bool "false" && killall Dock
+defaults write com.apple.dock autohide-delay -float 0
+defaults write com.apple.dock autohide-time-modifier -float 0.15
 
 # Wallpaper
-desktoppr "walls/nord_hills.png"
+desktoppr "./walls/nord_minimal.png"
 
 # Restart some services
 killall Dock
