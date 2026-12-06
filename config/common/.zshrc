@@ -13,6 +13,7 @@ alias ll="eza -l --icons=always --color=always"
 alias la="eza -a --icons=always --color=always"
 alias lla="eza -la --icons=always --color=always"
 alias tree="eza --tree --icons=always --color=always"
+alias g="lazygit"
 
 alias roblox='open -na Roblox --env HTTPS_PROXY=http://127.0.0.1:8080'
 alias roblox-studio='open -na RobloxStudio --env HTTPS_PROXY=http://127.0.0.1:8080'
