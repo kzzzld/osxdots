@@ -1,4 +1,4 @@
-font-family = Iosevka Nerd Font
+font-family = DepartureMono Nerd Font
 font-size = 16
 theme = Nord
 window-new-tab-position = end
@@ -6,6 +6,9 @@ window-padding-x = 20
 window-padding-y = 20
 window-save-state = never
 macos-option-as-alt = left
+cursor-style = block
+shell-integration-features = no-cursor
 # macos-titlebar-style = hidden
 background-opacity = 0.9
 quit-after-last-window-closed = true
+custom-shader = shaders/cursor_warp.glsl
