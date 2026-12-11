@@ -14,6 +14,7 @@ alias la="eza -a --icons=always --color=always"
 alias lla="eza -la --icons=always --color=always"
 alias tree="eza --tree --icons=always --color=always"
 alias g="lazygit"
+alias vis="vise"
 
 alias roblox='open -na Roblox --env HTTPS_PROXY=http://127.0.0.1:8080'
 alias roblox-studio='open -na RobloxStudio --env HTTPS_PROXY=http://127.0.0.1:8080'
@@ -28,3 +29,4 @@ export EDITOR="nvim"
 
 # Startup
 fastfetch -c neofetch
+export PATH=/opt/homebrew/opt/rustup/bin:$PATH
