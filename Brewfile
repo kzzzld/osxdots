@@ -9,6 +9,10 @@ tap "tonisives/tap"
 brew "alejandra"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# GNU compiler collection
+brew "gcc"
+# Music library manager and tagger
+brew "beets"
 # GNU binary tools for native development
 brew "binutils"
 # Console Matrix
@@ -21,10 +25,10 @@ brew "eza"
 brew "fastfetch"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
 # Play, record, convert, and stream many audio and video codecs
-brew "ffmpeg-full", link: true
-# GNU compiler collection
-brew "gcc"
+brew "ffmpeg-full"
 # GitHub command-line tool
 brew "gh"
 # Blazing fast terminal-ui for git written in rust
@@ -75,16 +79,24 @@ brew "python@3.12"
 brew "qemu"
 # Simple and easy-to-use library to learn videogames programming
 brew "raylib"
+# Command-line tool to customize Spotify client
+brew "spicetify-cli"
+# Fast, collaborative live terminal sharing over the web
+brew "sshx"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
 # Parser generator tool
 brew "tree-sitter-cli"
+# Instant terminal sharing
+brew "upterm"
 # Watch files and take action when they change
 brew "watchman"
 # Internet file retriever
 brew "wget"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
 # Pluggable terminal workspace, with terminal multiplexer as the base feature
 brew "zellij"
 # Real-time type-ahead completion for Zsh
@@ -129,11 +141,18 @@ cask "discord"
 cask "filmcraft"
 # Web browser
 cask "firefox"
+# Departure Mono patched with Nerd Fonts developer icons
+cask "font-departure-mono-nerd-font"
+# Iosevka patched with Nerd Fonts developer icons
+cask "font-iosevka-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Web browser
 cask "google-chrome"
+# Host-based application firewall
+cask "little-snitch"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Mouse utility to add gesture functions and smooth scrolling to 3rd party mice
@@ -142,20 +161,24 @@ cask "mac-mouse-fix"
 cask "mstcvk/tap/mc-download-manager", trusted: true
 # App to write, plan, collaborate, and get organised
 cask "notion"
-# Knowledge base that works on top of a local folder of plain text Markdown files
-cask "obsidian"
 # System-wide Vim mode
 cask "tonisives/tap/ovim", trusted: true
-# Minecraft launcher
-cask "prismlauncher"
+# Online multiplayer game platform
+cask "roblox"
+# Roblox IDE to build your experiences
+cask "robloxstudio"
 # Instant messaging application focusing on security
 cask "signal"
+# Music streaming service
+cask "spotify"
 # Video game digital distribution service
 cask "steam"
 # Real time file synchronisation software
 cask "syncthing-app"
 # Customizable email client
 cask "thunderbird"
+# Web browser focusing on security
+cask "tor-browser@alpha"
 # Virtual machines UI using QEMU
 cask "utm"
 # Native desktop client for WhatsApp
